@@ -16,12 +16,11 @@ function DeviceTerminal({ device, active }) {
       port={port}
       username={defaultMapRemoteName}
       password={defaultMapRemoteName}
-      keypath={undefined}
       active={active}
       history={output}
     /> : active ?
     <div className="terminal">
-      <pre className="terminal__telnet">{output}</pre>
+      <pre className="terminal__text">{output}</pre>
     </div> : null
   );
 }
