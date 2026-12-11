@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "checkJs": false,
+    "jsx": "react-jsx",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "preserveSymlinks": true,
+    "paths": {
+      "*": ["./webui/*"]
+    }
+  },
+  "include": ["src", "webui"]
+}

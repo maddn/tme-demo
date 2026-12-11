@@ -2,6 +2,7 @@ import js from '@eslint/js';
 import eslintReact from '@eslint-react/eslint-plugin';
 import globals from 'globals';
 import promise from 'eslint-plugin-promise';
+import reactHooks from 'eslint-plugin-react-hooks';
 
 export default [
   {
@@ -13,6 +14,7 @@ export default [
   promise.configs['flat/recommended'],
   eslintReact.configs.jsx,
   eslintReact.configs.dom,
+  reactHooks.configs.flat.recommended,
   {
     files: [ '**/*.{js,jsx}' ],
     languageOptions: {
